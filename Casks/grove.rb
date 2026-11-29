@@ -1,6 +1,6 @@
 cask "grove" do
-  version "0.1.0"
-  sha256 "f872c9d0d7a8982e9eb25ddd3b5d4939e463e5fdbef43610d950e4c138ce74a2"
+  version "0.2.0"
+  sha256 "7cad98ecb6625e9ee50441409e0b45a280e7c8b187590ea4c0d46767d25aaa8f"
 
   url "https://github.com/Magnodhi/grove/releases/download/v#{version}/grove-darwin-universal.zip"
   name "grove"
